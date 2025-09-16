@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # scrsp_irsad_playwright.py — irshad.az notbuklar → parquet (via playwright)
-# all comments kept in lowercase per your style
+
 
 import re, time, random, logging, sys, os, json
 from urllib.parse import urljoin
