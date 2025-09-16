@@ -4,7 +4,7 @@
 # - clicks listing "Daha çox göstər" to load all items
 # - on PDP: activates specs tab ("Xüsusiyyətlər"/"Ətraflı") then clicks "Hamısını göstər"/"Daha çox göstər"
 # - price parser ignores "12 ay", "%", tiny ints; prefers real prices
-# - same logging style as your other scrapers
+
 
 import re, time, random, logging, sys, os, json
 from urllib.parse import urljoin
